@@ -13,7 +13,7 @@
 
 **<br/>**
 
-**2. 정보 출처**
+**2. [정보 출처](https://github.com/hanminyee/OSS_2023_TeamProject/wiki/Information)**
 
 **<br/>**
 
