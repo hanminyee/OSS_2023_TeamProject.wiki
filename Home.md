@@ -17,7 +17,7 @@
 
 **<br/>**
 
-**3. 사용 언어 및 기술**
+**3. [사용 언어 및 기술](https://github.com/hanminyee/OSS_2023_TeamProject/wiki/UsingTool)**
 
 **<br/>**
 
