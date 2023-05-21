@@ -21,4 +21,4 @@
 
 **<br/>**
 
-**4. 개발자들**
+**4. [개발자들](https://github.com/hanminyee/OSS_2023_TeamProject/wiki/Developers)**
