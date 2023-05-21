@@ -9,8 +9,7 @@
 #### L-finder 사용하러 가기 [https://github.com/hanminyee/OSS_2023_TeamProject](https://github.com/hanminyee/OSS_2023_TeamProject)
 
 ## 목차
-
-**1. L-finder가 제공하는 서비스**
+**1. [L-finder가 제공하는 서비스](https://github.com/hanminyee/OSS_2023_TeamProject/wiki/Service)**
 
 **<br/>**
 
