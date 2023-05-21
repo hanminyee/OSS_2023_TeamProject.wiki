@@ -26,3 +26,7 @@
 **<br/>**
 
 **5. [함수설명](https://github.com/hanminyee/OSS_2023_TeamProject/wiki/FunctionInfo)**
+
+**<br/>**
+
+**6. [개발자 노트](https://github.com/hanminyee/OSS_2023_TeamProject/wiki/FunctionDeveloper)**
