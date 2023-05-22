@@ -50,8 +50,16 @@
 
 <br/>
 
-
+![https://github.com/hanminyee/OSS_2023_TeamProject/blob/main/screenshots/CallDataFunction.jpg?raw=true](https://github.com/hanminyee/OSS_2023_TeamProject/blob/main/screenshots/CallDataFunction.jpg?raw=true)
 
 ***9. SaveData(library *list[], int count) : 파일 저장 함수****
 
+<br/>
+
+![https://github.com/hanminyee/OSS_2023_TeamProject/blob/main/screenshots/SaveFileFunction.jpg?raw=true](https://github.com/hanminyee/OSS_2023_TeamProject/blob/main/screenshots/SaveFileFunction.jpg?raw=true)
+
 ***10. Recommendation(library *list[], int count) : 오늘의 도서관 추천 함수****
+
+<br/>
+
+![https://github.com/hanminyee/OSS_2023_TeamProject/blob/main/screenshots/RecommendationFunction.jpg?raw=true](https://github.com/hanminyee/OSS_2023_TeamProject/blob/main/screenshots/RecommendationFunction.jpg?raw=true)
